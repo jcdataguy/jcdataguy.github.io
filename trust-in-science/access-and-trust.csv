@@ -1,0 +1,7 @@
+Place,People surveyed,Confident they can get care (people),Not confident (people),"Trust science a lot, confident (%)","Trust science a lot, confident (%), 95% margin","Trust science a lot, not confident (%)","Trust science a lot, not confident (%), 95% margin",Gap (points),"Gap (points), 95% margin",Gap among people with similar backgrounds (points),"Gap among people with similar backgrounds (points), 95% margin",Gap among people with similar backgrounds and the same confidence in hospitals (points),"Gap among people with similar backgrounds and the same confidence in hospitals (points), 95% margin",Gap: p value,Gap: passes the stricter Holm test,"Gap, similar backgrounds and hospital confidence: p value","Gap, similar backgrounds and hospital confidence: passes the stricter Holm test"
+United States,1000,911,86,54.3,4.7,35.2,13.6,19.1,14.4,13.3,13.5,-3.5,14.0,0.0094,no,0.6229,no
+United Kingdom,1007,816,191,54.9,4.5,34.9,8.2,20.0,9.7,17.0,9.5,11.4,10.7,under 0.0001,yes,0.0374,no
+European Union,27271,21462,5596,52.2,1.5,32.0,2.7,15.0,3.1,13.3,3.1,5.4,3.4,under 0.0001,yes,0.0019,yes
+Kenya,1000,752,247,20.5,3.3,12.5,4.3,8.1,5.4,7.7,5.2,1.5,5.7,0.0036,yes,0.5925,no
+Malawi,1000,768,231,34.2,4.5,19.4,6.1,14.8,6.9,14.9,6.8,7.9,6.7,under 0.0001,yes,0.0218,no
+South Africa,1003,674,318,25.7,4.1,13.0,4.3,12.7,5.7,12.6,6.1,6.4,6.5,under 0.0001,yes,0.0519,no
