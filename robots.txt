@@ -1,2 +1,7 @@
-User-agent: *
+User-agent: Googlebot
+User-agent: Bingbot
+User-agent: DuckDuckBot
 Disallow: /
+
+User-agent: *
+Allow: /
